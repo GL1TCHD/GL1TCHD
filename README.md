@@ -1,35 +1,85 @@
- <h1 align="center">Hi 👋, I'm Murtaja Albasti</h1>
-<h3 align="center">A passionate programmer from Saudi Arabia</h3>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=EE122F&background=000000&center=true&random=false&width=963&height=100&lines=who+I+am+%3F;+Reverse+Engineer.;Artificial+intelligence+Developer.;Full-stack+Web+Developer.)](https://git.io/typing-svg)
-
-![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Murtaja-Albasti&theme=bear)
-![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Murtaja-Albasti&theme=bear)
-![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=Murtaja-Albasti&theme=bear)
-![](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Murtaja-Albasti&theme=bear&utcOffset=8)
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=murtaja-albasti&label=Profile%20views&color=0e75b6&style=flat" alt="murtaja-albasti" /> </p>
-
-
-
-- 🌱 I’m currently learning **Reverse Engineering, Game Hacking, And Artificial Intelligence**
-
-- 👨‍💻 All of my projects are available at [https://github.com/GL1TCHD](https://github.com/GL1TCHD)
-
-- 💬 Ask me about **react, python, vue.js, AI, multi-tasking programming**
-
-- 📫 How to reach me **Albasti1100@gmail.com**
-
-- ⚡ Fun fact **I love coffee more than my lovely catt 🤭**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/albasti1100" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="albasti1100" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/mohamed albasti" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mohamed albasti" height="30" width="40" /></a>
-<a href="https://kaggle.com/murtaja al-basti" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="murtaja al-basti" height="30" width="40" /></a>
+<p align="center">
+  <img src="assets/banner.svg" alt="GL1TCHD — player one" width="100%" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.cypress.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/6e46ec1fc23b60c8fd0d2f2ff46db82e16dbd75f/icons/cypress.svg" alt="cypress" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://nuxtjs.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/nuxtjs/nuxtjs-icon.svg" alt="nuxtjs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2600&pause=700&color=FF2BD6&center=true&vCenter=true&width=760&height=40&lines=%3E+loading+player+profile...;%3E+class%3A+netrunner+%2F%2F+tech+mage;%3E+fueled+by+coffee+%2B+one+judgmental+cat;%3E+building+servers%2C+bots%2C+IoT+%26+games;%3E+press+start+to+continue_" alt="typing" /></a>
+</p>
 
+<p align="center">
+  <a href="https://murtaja.dev"><img src="https://img.shields.io/badge/murtaja.dev-0d0620?style=flat-square&logo=firefoxbrowser&logoColor=00F0FF" /></a>
+  <a href="https://twitter.com/albasti1100"><img src="https://img.shields.io/badge/@albasti1100-0d0620?style=flat-square&logo=x&logoColor=FF2BD6" /></a>
+  <a href="mailto:albasti1100@gmail.com"><img src="https://img.shields.io/badge/send_a_message-0d0620?style=flat-square&logo=maildotru&logoColor=FFD34D" /></a>
+  <img src="https://komarev.com/ghpvc/?username=GL1TCHD&label=visitors&color=ff2bd6&style=flat-square" />
+</p>
 
+<img src="assets/divider.svg" width="100%" />
+
+<p align="center">
+  <img src="assets/player-card.svg" alt="player card" width="100%" />
+</p>
+
+<img src="assets/divider.svg" width="100%" />
+
+### `> cat lore.txt`
+
+```text
+a CS grad from Saudi Arabia who never stopped tinkering.
+by day i keep real servers and networks alive.
+by night: bots, IoT gadgets, game prototypes and weird ideas.
+
+  ▸ favourite hobby ...... breaking things to see how they work
+  ▸ party trick .......... cloning RFID cards with a Proxmark3
+  ▸ fun fact ............. i love coffee more than my cat ☕🐈
+  ▸ endgame .............. my own data / servers / IoT studio
+```
+
+<img src="assets/divider.svg" width="100%" />
+
+### 🎒 `inventory`
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,js,ts,vue,nuxtjs,nestjs,nodejs,react&theme=dark&perline=10" /><br/>
+  <img src="https://skillicons.dev/icons?i=linux,aws,docker,nginx,mysql,mongodb,tensorflow,arduino,raspberrypi,git&theme=dark&perline=10" /><br/>
+  <img src="https://skillicons.dev/icons?i=tailwind,electron,flask,godot,unreal,opengl,postman,vscode,pycharm,bash&theme=dark&perline=10" />
+</p>
+
+<img src="assets/divider.svg" width="100%" />
+
+### ⚔️ `quest log`
+
+| | quest | loot |
+|:-:|---|---|
+| 🏆 | **[XO-s](https://github.com/GL1TCHD/XO-s)** — tic-tac-toe, but you're allowed to cheat. AI opponent + online rooms | `Nuxt 4` `WebSockets` |
+| 🏆 | **Smart-lock heist** — emulated RFID cards with a Proxmark3 to walk past "secure" smart locks (graduation boss fight) | `Proxmark3` `RFID` |
+| 🏆 | **TikBot** — a Telegram bot that grew to 80+ commands, self-hosted on AWS EC2 | `Python` `AWS` `systemd` |
+| 🏆 | **Server-room watchdog** — ESP32 sensors + a camera that reads rack LEDs and screams when something's wrong | `ESP32` `OpenCV` `MQTT` |
+| 🏆 | **Midnight Fog** — a foggy little horror game: one flashlight, one street, something that only moves when you look away | `Godot` `GDScript` |
+| 🏆 | **[Program Builder](https://github.com/GL1TCHD/program-builder)** — desktop app that spawns new Nuxt projects in a few clicks | `Electron` `Vue` |
+| 🏆 | **[Holy Quran](https://github.com/GL1TCHD/HolyQuran)** — a calm, clean Quran reader | `Nuxt 3` `Tailwind` |
+| 🏆 | **[Subscriptions tracker](https://github.com/GL1TCHD/reactnative-simple-app)** — know where your money leaks every month | `React Native` `Expo` |
+| 🏆 | **[Data viz lab](https://github.com/GL1TCHD/Data-Visualization)** — flights, Spotify, insurance & iris, told with charts | `pandas` `seaborn` |
+| ⏳ | **MAIN QUEST** — build & sell my own digital products, then grow them into a data / servers / IoT company | `in progress…` |
+
+<img src="assets/divider.svg" width="100%" />
+
+### 📊 `stats.exe`
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=GL1TCHD&show_icons=true&theme=radical&hide_border=true&bg_color=0d0620&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GL1TCHD&layout=compact&theme=radical&hide_border=true&bg_color=0d0620&langs_count=8" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=GL1TCHD&theme=radical&hide_border=true&background=0D0620" />
+</p>
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=GL1TCHD&theme=radical&no-frame=true&no-bg=true&margin-w=6&column=7" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/GL1TCHD/GL1TCHD/output/snake-neon.svg" alt="contribution snake" width="100%" />
+</p>
+
+<p align="center">
+  <img src="assets/footer.svg" alt="press start" width="100%" />
+</p>

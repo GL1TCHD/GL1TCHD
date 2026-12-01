@@ -27,6 +27,7 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/snake-neon.svg?color_snake=#ff2bd6&color_dots=#1a0f33,#3b1a6b,#6b2fb8,#a855f7,#00f0ff&color_background=#0d0620
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           
