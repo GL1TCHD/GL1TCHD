@@ -66,14 +66,11 @@ by night: bots, IoT gadgets, game prototypes and weird ideas.
 ### 📊 `stats.exe`
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=GL1TCHD&show_icons=true&theme=radical&hide_border=true&bg_color=0d0620&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GL1TCHD&layout=compact&theme=radical&hide_border=true&bg_color=0d0620&langs_count=8" />
+  <img src="https://raw.githubusercontent.com/GL1TCHD/GL1TCHD/output/save-file.svg" alt="save file" width="49%" />
+  <img src="https://raw.githubusercontent.com/GL1TCHD/GL1TCHD/output/skill-tree.svg" alt="skill tree" width="49%" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=GL1TCHD&theme=radical&hide_border=true&background=0D0620" />
-</p>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=GL1TCHD&theme=radical&no-frame=true&no-bg=true&margin-w=6&column=7" />
 </p>
 
 <p align="center">
