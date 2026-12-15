@@ -8,7 +8,6 @@
 
 <p align="center">
   <a href="https://murtaja.dev"><img src="https://img.shields.io/badge/murtaja.dev-0d0620?style=flat-square&logo=firefoxbrowser&logoColor=00F0FF" /></a>
-  <a href="https://twitter.com/albasti1100"><img src="https://img.shields.io/badge/@albasti1100-0d0620?style=flat-square&logo=x&logoColor=FF2BD6" /></a>
   <a href="mailto:albasti1100@gmail.com"><img src="https://img.shields.io/badge/send_a_message-0d0620?style=flat-square&logo=maildotru&logoColor=FFD34D" /></a>
   <img src="https://komarev.com/ghpvc/?username=GL1TCHD&label=visitors&color=ff2bd6&style=flat-square" />
 </p>
